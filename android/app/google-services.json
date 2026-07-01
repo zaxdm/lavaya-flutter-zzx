@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "428881857793",
+    "project_id": "lavaya-7b81f",
+    "storage_bucket": "lavaya-7b81f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428881857793:android:373f2ab7f1024931339f00",
+        "android_client_info": {
+          "package_name": "com.example.lavaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJudLg8NwXiKofclewmh2GQz_MUzrM9ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

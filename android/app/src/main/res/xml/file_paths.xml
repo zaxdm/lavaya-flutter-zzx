@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  file_paths.xml — requerido por androidx.core.content.FileProvider
+  usado por image_picker para pasar URIs de la cámara de forma segura.
+  Referenciado desde AndroidManifest.xml en el bloque <provider>.
+-->
+<paths>
+    <!-- Imágenes capturadas con la cámara guardadas en el almacenamiento externo de la app -->
+    <external-files-path name="image_picker" path="." />
+    <!-- Fallback para versiones anteriores de image_picker que usan caché -->
+    <cache-path name="image_picker_cache" path="." />
+    <!-- Almacenamiento externo compartido (galería) -->
+    <external-path name="external" path="." />
+</paths>
